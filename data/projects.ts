@@ -10,7 +10,14 @@ export const projects: ProjectData[] = [
       pt: "Empresa que cofundei para criar sites e sistemas sob medida para pequenos negócios, freelancers e empreendedores: catálogos com pedido por WhatsApp, agendamento online, sistemas de gestão, planilhas personalizadas, automação com a API oficial do WhatsApp e aplicativos. Os dois sócios acompanham cada projeto do primeiro contato até a entrega, com atendimento 100% online para todo o Brasil. O site da empresa apresenta os serviços, o processo em quatro etapas e o contato direto.",
       en: "A company I co-founded to build custom websites and systems for small businesses, freelancers and entrepreneurs: catalogs with WhatsApp ordering, online scheduling, management systems, custom spreadsheets, automation with the official WhatsApp API, and apps. Both partners follow each project from first contact to delivery, with fully online service across Brazil. The company site presents the services, the four-step process and direct contact.",
     },
-    images: ["/gm-solutions/home.png"],
+    images: [
+      "/gm-solutions/home.png",
+      "/gm-solutions/servicos.png",
+      "/gm-solutions/como-funciona.png",
+      "/gm-solutions/projetos.png",
+      "/gm-solutions/finpulse.png",
+      "/gm-solutions/itapuca.png",
+    ],
     tags: ["Sites sob medida", "Sistemas de gestão", "WhatsApp API", "Apps", "Planilhas"],
     type: "company",
     featured: true,
@@ -26,6 +33,7 @@ export const projects: ProjectData[] = [
       en: "A temporary folder for passing files straight between browsers over WebRTC. The Spring Boot backend only handles signalling over WebSocket/STOMP and never reads or stores file bytes: create a folder, share the 6-digit PIN, and the folder disappears after 15 minutes of inactivity (2 hours at most). When the network blocks the direct connection, data goes through an own TURN relay (coturn), still end-to-end encrypted. The owner picks the entry mode (approval, password or open), and requests are rate-limited per IP.",
     },
     images: ["/passapraca/intro.png"],
+    galleryFit: "cover",
     tags: [
       "Java 21",
       "Spring Boot 4",
@@ -43,30 +51,6 @@ export const projects: ProjectData[] = [
   },
   {
     title: {
-      pt: "TransBras",
-      en: "TransBras",
-    },
-    description: {
-      pt: "Projeto de website Fullstack. Sistema de comunicações cliente/empresa, informações e disponibilidade de fretes e lances.",
-      en: "Fullstack website project. Client/company communication system, freight information and bidding availability.",
-    },
-    images: ["/transbras-sample.png"],
-    tags: [
-      "Java",
-      "Spring Boot",
-      "PostgreSQL",
-      "JWT",
-      "Swagger",
-      "Docker",
-      "React",
-      "NestJs",
-      "Monorepo",
-    ],
-    type: "personal",
-    github: "http://github.com/Viinicius-Muller/transbras-portfolio",
-  },
-  {
-    title: {
       pt: "Ambiente JMuller",
       en: "JMuller Ambient",
     },
@@ -75,7 +59,7 @@ export const projects: ProjectData[] = [
       en: "Mobile application being developed for JMuller company in Curitiba, helping students and teachers manage classes and connections.",
     },
     images: ["/jmuller-sample.png"],
-    art: "mobile",
+    cover: "/covers/jmuller.webp",
     tags: [
       "Azure",
       "Java",
@@ -101,7 +85,7 @@ export const projects: ProjectData[] = [
       "/firebase-storage-spring/intro.png",
       "/firebase-storage-spring/second.png",
     ],
-    art: "firebase",
+    cover: "/covers/firebase.webp",
     tags: [
       "Java 17",
       "Spring Boot 4",
@@ -117,21 +101,6 @@ export const projects: ProjectData[] = [
   },
   {
     title: {
-      pt: "Pipeline de Dados de Frete",
-      en: "Freight Data Pipeline",
-    },
-    description: {
-      pt: "Automação de processos de criação de data para Excel -> CSV -> Wix Data usando Python. Criado para automatizar tarefas no meu trabalho.",
-      en: "Automation of processes for creating data for Excel -> CSV -> Wix Data using Python. Created to automate tasks in my job.",
-    },
-    images: [],
-    art: "pipeline",
-    tags: ["Python", "Pandas", "OpenPyXL", "Wix Data API"],
-    type: "personal",
-    github: "https://github.com/Viinicius-Muller/freight-data-pipeline",
-  },
-  {
-    title: {
       pt: "Sistema de GPS estilo Uber",
       en: "Uber-like GPS System",
     },
@@ -144,7 +113,7 @@ export const projects: ProjectData[] = [
       "/uber-kafka-gps/post.jpg",
       "/uber-kafka-gps/get.jpg",
     ],
-    art: "gps",
+    cover: "/covers/gps.webp",
     tags: ["Java 17", "Spring Boot 4", "Kafka", "MongoDB", "Docker", "Maven"],
     type: "personal",
     github: "https://github.com/Viinicius-Muller/uber-like-gps-system",

@@ -121,7 +121,7 @@ export function ProjectDetail({ slug }: { slug: string }) {
                           index={active}
                           eager
                           alt={`${title} — ${language === "pt" ? "captura de tela" : "interface screenshot"}`}
-                          className="object-contain"
+                          className={project.galleryFit === "cover" ? "object-cover object-top" : "object-contain"}
                         />
                       </motion.div>
                     </AnimatePresence>

@@ -14,6 +14,7 @@ import {
   TechIcon,
 } from "@/components/ui-kit"
 import { cn } from "@/lib/utils"
+import { BrazilFlag, SpainFlag, USAFlag } from "@/components/flags"
 
 type FilterId = "all" | (typeof skillCategories)[number]["id"]
 
@@ -42,9 +43,9 @@ export function Skills() {
   }))
 
   const languages = [
-    { name: t("skills.langPortuguese"), level: t("skills.langNative"), pct: 100 },
-    { name: t("skills.langEnglish"), level: t("skills.langAdvanced"), pct: 85 },
-    { name: t("skills.langSpanish"), level: t("skills.langIntermediate"), pct: 55 },
+    { name: t("skills.langPortuguese"), level: t("skills.langNative"), pct: 100, Flag: BrazilFlag },
+    { name: t("skills.langEnglish"), level: t("skills.langAdvanced"), pct: 85, Flag: USAFlag },
+    { name: t("skills.langSpanish"), level: t("skills.langIntermediate"), pct: 55, Flag: SpainFlag },
   ]
 
   return (
@@ -163,7 +164,10 @@ export function Skills() {
               <StaggerItem key={lang.name}>
                 <GlassCard padding="md" className="rounded-2xl">
                   <div className="flex items-baseline justify-between gap-3">
-                    <h4 className="font-medium text-foreground">{lang.name}</h4>
+                    <h4 className="flex items-center gap-2.5 font-medium text-foreground">
+                      <lang.Flag className="h-4 w-6 shrink-0 rounded-[2px] shadow-sm" />
+                      {lang.name}
+                    </h4>
                     <span className="text-sm text-accent">{lang.level}</span>
                   </div>
                   <div className="mt-4 h-1 overflow-hidden rounded-full bg-white/10" aria-hidden="true">
